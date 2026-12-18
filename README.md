@@ -2,6 +2,10 @@
 
 # shopify-steps
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship-js/shopify-steps) · [GitHub](https://github.com/webship/shopify-steps) · [Issues](https://github.com/webship/shopify-steps/issues) · [Releases](https://github.com/webship/shopify-steps/releases) · [Docs](https://webship.co/docs/webship-js/2.0.x/shopify-step-definitions) · [Webship-js](https://webship.co/docs/webship-js/2.0.x)
+<!-- links:end -->
+
 Cucumber step definitions for online stores built on Shopify, for
 [webship-js](https://webship.co/docs/webship-js/2.0.x), a BDD browser automation
 harness built on Playwright and Cucumber-js.
@@ -259,8 +263,10 @@ update the check, not the step.
 ## Install
 
 ```bash
-npm install --save-dev @webship-js/shopify-steps
+npm install --save-dev webship-js @webship-js/shopify-steps
 ```
+
+Then add its steps to `cucumber.js`, after those of webship-js, as in [From nothing to a green run](#from-nothing-to-a-green-run).
 
 ## Quick start
 
@@ -307,6 +313,12 @@ step packs of other store and site platforms (`@webship-js/magento-steps`,
 store for "…"`, `I remove "…" from the cart`, `I accept the cookies` and `I should see
 the cookie banner`, among others. A project that tests the stores of two platforms
 loads each platform's pack in a profile of its own.
+
+## Users and roles
+
+None: the sites this covers have no sign-in, so no account is needed.
+
+Roles as Shopify documents them: https://help.shopify.com/en/manual/your-account/users
 
 ## Test users
 
